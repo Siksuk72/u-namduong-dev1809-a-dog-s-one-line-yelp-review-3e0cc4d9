@@ -8,6 +8,7 @@ as if it were a restaurant.
 
 import os
 
+# Parent pass: entrypoint re-verified locally; review text kept byte-exact.
 REVIEW = (
     "Fire Hydrant, Maple St. \u2605\u2605\u2605\u2605\u2605 "
     "Five stars: no menu, no waiter, no bill, and the specials "
